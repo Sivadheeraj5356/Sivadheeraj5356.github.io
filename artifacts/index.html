@@ -128,12 +128,13 @@ a{color:inherit}
 <div class="art">
 <span class="no">06</span>
 <div>
-<h2>category_encoders: two merged fixes in leave-one-out encoding</h2>
+<h2>category_encoders: three merged fixes in leave-one-out and ordinal encoding</h2>
 <div class="meta"><span class="tag">oss, merged</span>Nov 2026</div>
-<p>scikit-learn-contrib's category_encoders broke in two leave-one-out encoding paths. #572: unseen labels of mixed types crashed the encoding - unseen categories now encode cleanly. #576: integer category columns with gaps in their labels crashed with a dtype conversion error - missing integer categories are now preserved through the conversion. Both merged.</p>
+<p>scikit-learn-contrib's category_encoders broke in two leave-one-out encoding paths. #572: unseen labels of mixed types crashed the encoding - unseen categories now encode cleanly. #576: integer category columns with gaps in their labels crashed with a dtype conversion error - missing integer categories are now preserved through the conversion. #581: integer category labels beyond float64 precision (such as 2^60 + 1) silently rounded to the same double and collapsed into duplicate mapping keys, crashing OrdinalEncoder and the supervised encoders built on it - large integer labels now stay exact through the mappings. All merged.</p>
 <ul>
 <li>PR - <a href="https://github.com/scikit-learn-contrib/category_encoders/pull/572" rel="noopener noreferrer" target="_blank">#572, mixed-type unseen labels</a></li>
 <li>PR - <a href="https://github.com/scikit-learn-contrib/category_encoders/pull/576" rel="noopener noreferrer" target="_blank">#576, missing integer categories</a></li>
+<li>PR - <a href="https://github.com/scikit-learn-contrib/category_encoders/pull/581" rel="noopener noreferrer" target="_blank">#581, integer labels beyond float64 precision</a></li>
 </ul>
 </div>
 </div>
