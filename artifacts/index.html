@@ -126,11 +126,12 @@ a{color:inherit}
 <div class="art">
 <span class="no">06</span>
 <div>
-<h2>category_encoders #572: LeaveOneOutEncoder with mixed-type unseen labels</h2>
+<h2>category_encoders: two merged fixes in leave-one-out encoding</h2>
 <div class="meta"><span class="tag">oss, merged</span>Nov 2026</div>
-<p>scikit-learn-contrib's category_encoders broke on unseen labels of mixed types in leave-one-out encoding. Fixed the handling so unseen categories encode cleanly. Merged.</p>
+<p>scikit-learn-contrib's category_encoders broke in two leave-one-out encoding paths. #572: unseen labels of mixed types crashed the encoding - unseen categories now encode cleanly. #576: integer category columns with gaps in their labels crashed with a dtype conversion error - missing integer categories are now preserved through the conversion. Both merged.</p>
 <ul>
-<li>PR - <a href="https://github.com/scikit-learn-contrib/category_encoders/pull/572" rel="noopener noreferrer" target="_blank">scikit-learn-contrib/category_encoders#572</a></li>
+<li>PR - <a href="https://github.com/scikit-learn-contrib/category_encoders/pull/572" rel="noopener noreferrer" target="_blank">#572, mixed-type unseen labels</a></li>
+<li>PR - <a href="https://github.com/scikit-learn-contrib/category_encoders/pull/576" rel="noopener noreferrer" target="_blank">#576, missing integer categories</a></li>
 </ul>
 </div>
 </div>
@@ -138,19 +139,6 @@ a{color:inherit}
 
 <div class="art">
 <span class="no">07</span>
-<div>
-<h2>category_encoders #576: LeaveOneOutEncoder with missing integer categories</h2>
-<div class="meta"><span class="tag">oss, merged</span>Nov 2026</div>
-<p>Integer category columns with gaps in their labels crashed leave-one-out encoding with a dtype conversion error. Missing integer categories are now preserved through the conversion. Merged.</p>
-<ul>
-<li>PR - <a href="https://github.com/scikit-learn-contrib/category_encoders/pull/576" rel="noopener noreferrer" target="_blank">scikit-learn-contrib/category_encoders#576</a></li>
-</ul>
-</div>
-</div>
-
-
-<div class="art">
-<span class="no">08</span>
 <div>
 <h2>tianshou: two merged fixes in the PyTorch RL library</h2>
 <div class="meta"><span class="tag">oss, merged</span>Nov 2026</div>
@@ -164,7 +152,7 @@ a{color:inherit}
 
 
 <div class="art">
-<span class="no">09</span>
+<span class="no">08</span>
 <div>
 <h2>EvalScope: two merged fixes in the perf benchmark runner</h2>
 <div class="meta"><span class="tag">oss, merged</span>Nov 2026</div>
@@ -178,7 +166,7 @@ a{color:inherit}
 
 
 <div class="art">
-<span class="no">10</span>
+<span class="no">09</span>
 <div>
 <h2>runable-resume-bench: crash and resume tests for long-running jobs</h2>
 <div class="meta"><span class="tag">benchmark</span>Oct 2026</div>
@@ -191,7 +179,7 @@ a{color:inherit}
 
 
 <div class="art">
-<span class="no">11</span>
+<span class="no">10</span>
 <div>
 <h2>terminus-logs: a catalog of 448 authored Terminal-Bench environments</h2>
 <div class="meta"><span class="tag">benchmark</span>Aug 2026</div>
@@ -203,7 +191,7 @@ a{color:inherit}
 </div>
 
 <div class="art">
-<span class="no">12</span>
+<span class="no">11</span>
 <div>
 <h2>phone-use: computer-use, but for Android</h2>
 <div class="meta"><span class="tag">system</span>Oct 2026</div>
@@ -215,7 +203,7 @@ a{color:inherit}
 </div>
 
 <div class="art">
-<span class="no">13</span>
+<span class="no">12</span>
 <div>
 <h2>tuneforge: a fine-tuning toolkit for open-weight LLMs</h2>
 <div class="meta"><span class="tag">tool</span>Nov 2026</div>
@@ -227,7 +215,7 @@ a{color:inherit}
 </div>
 
 <div class="art">
-<span class="no">14</span>
+<span class="no">13</span>
 <div>
 <h2>patchline: self-maintaining API clients</h2>
 <div class="meta"><span class="tag">tool</span>Nov 2026</div>
@@ -239,7 +227,7 @@ a{color:inherit}
 </div>
 
 <div class="art">
-<span class="no">15</span>
+<span class="no">14</span>
 <div>
 <h2>crux-creative-bench: an eval suite for ad-creative models</h2>
 <div class="meta"><span class="tag">benchmark</span>Oct 2026</div>
@@ -251,7 +239,7 @@ a{color:inherit}
 </div>
 
 <div class="art">
-<span class="no">16</span>
+<span class="no">15</span>
 <div>
 <h2>vela-scheduler-bench: a verifiable eval env for scheduling agents</h2>
 <div class="meta"><span class="tag">benchmark</span>Oct 2026</div>
@@ -265,7 +253,7 @@ a{color:inherit}
 
 
 <div class="art">
-<span class="no">17</span>
+<span class="no">16</span>
 <div>
 <h2>AgentForge: an agent builder with auto-grading</h2>
 <div class="meta"><span class="tag">system</span>2026</div>
@@ -279,7 +267,7 @@ a{color:inherit}
 
 
 <div class="art">
-<span class="no">18</span>
+<span class="no">17</span>
 <div>
 <h2>answerthis-citation-atlas: citation graphs from OpenAlex</h2>
 <div class="meta"><span class="tag">tool</span>Oct 2026</div>
@@ -292,7 +280,7 @@ a{color:inherit}
 
 
 <div class="art">
-<span class="no">19</span>
+<span class="no">18</span>
 <div>
 <h2>StockVaani: Indian-language voice order notes for small shops</h2>
 <div class="meta"><span class="tag">voice</span>Nov 2026</div>
@@ -305,7 +293,7 @@ a{color:inherit}
 
 
 <div class="art">
-<span class="no">20</span>
+<span class="no">19</span>
 <div>
 <h2>PlayGarden: 24 real-time multiplayer games</h2>
 <div class="meta"><span class="tag">live product</span>Nov 2026</div>
