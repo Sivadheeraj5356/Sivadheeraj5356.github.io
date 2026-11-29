@@ -152,11 +152,12 @@ a{color:inherit}
 <div class="art">
 <span class="no">08</span>
 <div>
-<h2>tianshou #1322: excluding NaNs from moving-average statistics</h2>
+<h2>tianshou: two merged fixes in the PyTorch RL library</h2>
 <div class="meta"><span class="tag">oss, merged</span>Nov 2026</div>
-<p>Tianshou is a widely used PyTorch RL library. Its moving-average statistics let NaN values leak into the running numbers and corrupt them. NaNs are now excluded from the computation. Merged.</p>
+<p>Tianshou is a widely used PyTorch RL library. #1322: its moving-average statistics let NaN values leak into the running numbers and corrupt them - NaNs are now excluded from the computation. #1326: RunningMeanStd stored a documented initial standard deviation as the variance, so observations were normalized by its square root - the value is now squared on construction. Both merged.</p>
 <ul>
-<li>PR - <a href="https://github.com/thu-ml/tianshou/pull/1322" rel="noopener noreferrer" target="_blank">thu-ml/tianshou#1322</a></li>
+<li>PR - <a href="https://github.com/thu-ml/tianshou/pull/1322" rel="noopener noreferrer" target="_blank">#1322, NaNs in moving-average statistics</a></li>
+<li>PR - <a href="https://github.com/thu-ml/tianshou/pull/1326" rel="noopener noreferrer" target="_blank">#1326, initial RunningMeanStd std stored as variance</a></li>
 </ul>
 </div>
 </div>
