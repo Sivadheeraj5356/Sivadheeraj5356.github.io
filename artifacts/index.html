@@ -113,11 +113,13 @@ a{color:inherit}
 <div class="art">
 <span class="no">05</span>
 <div>
-<h2>EvalScope #2115: rejecting Responses streams without a terminal event</h2>
+<h2>EvalScope: three merged fixes in the perf benchmark runner</h2>
 <div class="meta"><span class="tag">oss, merged</span>Nov 2026</div>
-<p>ModelScope's LLM benchmark harness hung waiting on streams that never send a completion event. The perf runner now rejects those streams instead of blocking the benchmark. Merged.</p>
+<p>ModelScope's LLM benchmark harness, three fixes. #2115: the perf runner hung waiting on Responses streams that never send a terminal event - those streams are now rejected instead of blocking the benchmark. #2221: complete JSON request bodies in line_by_line datasets got overwritten with CLI defaults, so the benchmark sent a different workload than the file described - explicit body fields now win. #2231: plain-text lines that parse as JSON scalars (42, true, null) were treated as request payloads and broke chat requests - they now fall back to the plain-text prompt path. All merged.</p>
 <ul>
-<li>PR - <a href="https://github.com/modelscope/evalscope/pull/2115" rel="noopener noreferrer" target="_blank">modelscope/evalscope#2115</a></li>
+<li>PR - <a href="https://github.com/modelscope/evalscope/pull/2115" rel="noopener noreferrer" target="_blank">#2115, streams without a terminal event</a></li>
+<li>PR - <a href="https://github.com/modelscope/evalscope/pull/2221" rel="noopener noreferrer" target="_blank">#2221, Responses request body fields</a></li>
+<li>PR - <a href="https://github.com/modelscope/evalscope/pull/2231" rel="noopener noreferrer" target="_blank">#2231, JSON scalar prompts as text</a></li>
 </ul>
 </div>
 </div>
@@ -154,20 +156,6 @@ a{color:inherit}
 <div class="art">
 <span class="no">08</span>
 <div>
-<h2>EvalScope: two merged fixes in the perf benchmark runner</h2>
-<div class="meta"><span class="tag">oss, merged</span>Nov 2026</div>
-<p>#2221: complete JSON request bodies in line_by_line datasets got overwritten with CLI defaults, so the benchmark sent a different workload than the file described - explicit body fields now win. #2231: plain-text lines that parse as JSON scalars (42, true, null) were treated as request payloads and broke chat requests - they now fall back to the plain-text prompt path. Both merged.</p>
-<ul>
-<li>PR - <a href="https://github.com/modelscope/evalscope/pull/2221" rel="noopener noreferrer" target="_blank">#2221, Responses request body fields</a></li>
-<li>PR - <a href="https://github.com/modelscope/evalscope/pull/2231" rel="noopener noreferrer" target="_blank">#2231, JSON scalar prompts as text</a></li>
-</ul>
-</div>
-</div>
-
-
-<div class="art">
-<span class="no">09</span>
-<div>
 <h2>runable-resume-bench: crash and resume tests for long-running jobs</h2>
 <div class="meta"><span class="tag">benchmark</span>Oct 2026</div>
 <p>TypeScript benchmark that kills jobs mid-run and verifies they resume correctly. A working eval harness with fixtures, not a slide.</p>
@@ -179,7 +167,7 @@ a{color:inherit}
 
 
 <div class="art">
-<span class="no">10</span>
+<span class="no">09</span>
 <div>
 <h2>terminus-logs: a catalog of 448 authored Terminal-Bench environments</h2>
 <div class="meta"><span class="tag">benchmark</span>Aug 2026</div>
@@ -191,7 +179,7 @@ a{color:inherit}
 </div>
 
 <div class="art">
-<span class="no">11</span>
+<span class="no">10</span>
 <div>
 <h2>phone-use: computer-use, but for Android</h2>
 <div class="meta"><span class="tag">system</span>Oct 2026</div>
@@ -203,7 +191,7 @@ a{color:inherit}
 </div>
 
 <div class="art">
-<span class="no">12</span>
+<span class="no">11</span>
 <div>
 <h2>tuneforge: a fine-tuning toolkit for open-weight LLMs</h2>
 <div class="meta"><span class="tag">tool</span>Nov 2026</div>
@@ -215,7 +203,7 @@ a{color:inherit}
 </div>
 
 <div class="art">
-<span class="no">13</span>
+<span class="no">12</span>
 <div>
 <h2>patchline: self-maintaining API clients</h2>
 <div class="meta"><span class="tag">tool</span>Nov 2026</div>
@@ -227,7 +215,7 @@ a{color:inherit}
 </div>
 
 <div class="art">
-<span class="no">14</span>
+<span class="no">13</span>
 <div>
 <h2>crux-creative-bench: an eval suite for ad-creative models</h2>
 <div class="meta"><span class="tag">benchmark</span>Oct 2026</div>
@@ -239,7 +227,7 @@ a{color:inherit}
 </div>
 
 <div class="art">
-<span class="no">15</span>
+<span class="no">14</span>
 <div>
 <h2>vela-scheduler-bench: a verifiable eval env for scheduling agents</h2>
 <div class="meta"><span class="tag">benchmark</span>Oct 2026</div>
@@ -253,7 +241,7 @@ a{color:inherit}
 
 
 <div class="art">
-<span class="no">16</span>
+<span class="no">15</span>
 <div>
 <h2>AgentForge: an agent builder with auto-grading</h2>
 <div class="meta"><span class="tag">system</span>2026</div>
@@ -267,7 +255,7 @@ a{color:inherit}
 
 
 <div class="art">
-<span class="no">17</span>
+<span class="no">16</span>
 <div>
 <h2>answerthis-citation-atlas: citation graphs from OpenAlex</h2>
 <div class="meta"><span class="tag">tool</span>Oct 2026</div>
@@ -280,7 +268,7 @@ a{color:inherit}
 
 
 <div class="art">
-<span class="no">18</span>
+<span class="no">17</span>
 <div>
 <h2>StockVaani: Indian-language voice order notes for small shops</h2>
 <div class="meta"><span class="tag">voice</span>Nov 2026</div>
@@ -293,7 +281,7 @@ a{color:inherit}
 
 
 <div class="art">
-<span class="no">19</span>
+<span class="no">18</span>
 <div>
 <h2>PlayGarden: 24 real-time multiplayer games</h2>
 <div class="meta"><span class="tag">live product</span>Nov 2026</div>
