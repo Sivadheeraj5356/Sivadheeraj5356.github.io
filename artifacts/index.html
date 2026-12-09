@@ -158,6 +158,18 @@ a{color:inherit}
 <div class="art">
 <span class="no">08</span>
 <div>
+<h2>AI-Scientist-v3: pytest 9.2 startup crash in the test setup</h2>
+<div class="meta"><span class="tag">oss, merged</span>Dec 2026</div>
+<p>SakanaAI's AI-Scientist-v3 allows pytest 8 and up, so a fresh install resolves pytest 9.2, where the private helper its conftest used for a short tmp_path root gained a required cleanup argument. Pytest crashed with an internal error before collecting any test, and CI stayed green only because the lockfile pinned an older pytest. #14 passes the new argument and keeps older versions working. Merged.</p>
+<ul>
+<li>PR - <a href="https://github.com/SakanaAI/AI-Scientist-v3/pull/14" rel="noopener noreferrer" target="_blank">#14, tolerate pytest 9.2 register kwarg in conftest</a></li>
+</ul>
+</div>
+</div>
+
+<div class="art">
+<span class="no">09</span>
+<div>
 <h2>runable-resume-bench: crash and resume tests for long-running jobs</h2>
 <div class="meta"><span class="tag">benchmark</span>Oct 2026</div>
 <p>TypeScript benchmark that kills jobs mid-run and verifies they resume correctly. A working eval harness with fixtures, not a slide.</p>
@@ -169,7 +181,7 @@ a{color:inherit}
 
 
 <div class="art">
-<span class="no">09</span>
+<span class="no">10</span>
 <div>
 <h2>terminus-logs: a catalog of 448 authored Terminal-Bench environments</h2>
 <div class="meta"><span class="tag">benchmark</span>Aug 2026</div>
@@ -181,7 +193,7 @@ a{color:inherit}
 </div>
 
 <div class="art">
-<span class="no">10</span>
+<span class="no">11</span>
 <div>
 <h2>phone-use: computer-use, but for Android</h2>
 <div class="meta"><span class="tag">system</span>Oct 2026</div>
@@ -193,7 +205,7 @@ a{color:inherit}
 </div>
 
 <div class="art">
-<span class="no">11</span>
+<span class="no">12</span>
 <div>
 <h2>tuneforge: a fine-tuning toolkit for open-weight LLMs</h2>
 <div class="meta"><span class="tag">tool</span>Nov 2026</div>
@@ -205,7 +217,7 @@ a{color:inherit}
 </div>
 
 <div class="art">
-<span class="no">12</span>
+<span class="no">13</span>
 <div>
 <h2>patchline: self-maintaining API clients</h2>
 <div class="meta"><span class="tag">tool</span>Nov 2026</div>
@@ -217,7 +229,7 @@ a{color:inherit}
 </div>
 
 <div class="art">
-<span class="no">13</span>
+<span class="no">14</span>
 <div>
 <h2>crux-creative-bench: an eval suite for ad-creative models</h2>
 <div class="meta"><span class="tag">benchmark</span>Oct 2026</div>
@@ -229,7 +241,7 @@ a{color:inherit}
 </div>
 
 <div class="art">
-<span class="no">14</span>
+<span class="no">15</span>
 <div>
 <h2>vela-scheduler-bench: a verifiable eval env for scheduling agents</h2>
 <div class="meta"><span class="tag">benchmark</span>Oct 2026</div>
@@ -243,7 +255,7 @@ a{color:inherit}
 
 
 <div class="art">
-<span class="no">15</span>
+<span class="no">16</span>
 <div>
 <h2>AgentForge: an agent builder with auto-grading</h2>
 <div class="meta"><span class="tag">system</span>2026</div>
@@ -257,7 +269,7 @@ a{color:inherit}
 
 
 <div class="art">
-<span class="no">16</span>
+<span class="no">17</span>
 <div>
 <h2>answerthis-citation-atlas: citation graphs from OpenAlex</h2>
 <div class="meta"><span class="tag">tool</span>Oct 2026</div>
@@ -270,7 +282,7 @@ a{color:inherit}
 
 
 <div class="art">
-<span class="no">17</span>
+<span class="no">18</span>
 <div>
 <h2>StockVaani: Indian-language voice order notes for small shops</h2>
 <div class="meta"><span class="tag">voice</span>Nov 2026</div>
@@ -283,7 +295,7 @@ a{color:inherit}
 
 
 <div class="art">
-<span class="no">18</span>
+<span class="no">19</span>
 <div>
 <h2>PlayGarden: 24 real-time multiplayer games</h2>
 <div class="meta"><span class="tag">live product</span>Nov 2026</div>
