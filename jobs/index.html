@@ -27,8 +27,8 @@ a{color:inherit}
 .head{padding:clamp(40px,8vh,80px) 0 10px;max-width:680px}
 .head h1{font-size:clamp(28px,2.6vw,34px);font-weight:800;letter-spacing:-.02em}
 .head .bio{margin-top:16px;font-size:15px;line-height:1.7;color:var(--muted)}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:34px}
-.stat{background:var(--paper);padding:18px 18px 16px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));margin-top:34px;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.stat{background:var(--paper);padding:18px 18px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
 .stat .n{font-family:'JetBrains Mono',monospace;font-size:24px;font-weight:500;letter-spacing:-.02em}
 .stat .l{margin-top:6px;font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .stat .s{margin-top:6px;font-size:12px;line-height:1.5;color:var(--muted)}
@@ -38,11 +38,11 @@ h2.sec .c{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.
 p.note{margin-top:10px;font-size:13px;line-height:1.7;color:var(--muted);max-width:78ch}
 .filter{margin-top:18px;width:100%;max-width:340px;padding:9px 12px;border:1px solid var(--line);background:var(--paper);color:var(--ink);font-family:'JetBrains Mono',monospace;font-size:12px}
 .filter:focus{outline:none;border-color:var(--ink)}
-table{width:100%;border-collapse:collapse;margin-top:14px;font-size:12.5px}
-thead th{text-align:left;font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:400;padding:0 12px 8px 0;border-bottom:1px solid var(--line);white-space:nowrap}
-tbody td{padding:11px 12px 11px 0;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.6}
-tbody td.co{font-weight:600;white-space:nowrap}
-tbody td.mono{font-family:'JetBrains Mono',monospace;font-size:11.5px;color:var(--muted);white-space:nowrap}
+table{width:100%;border-collapse:collapse;margin-top:14px;font-size:12.5px;table-layout:fixed}
+thead th{text-align:left;font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:400;padding:0 12px 8px 0;border-bottom:1px solid var(--line)}
+tbody td{padding:11px 12px 11px 0;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.6;overflow-wrap:anywhere}
+tbody td.co{font-weight:600}
+tbody td.mono{font-family:'JetBrains Mono',monospace;font-size:11.5px;color:var(--muted)}
 tbody td .small{display:block;color:var(--muted);font-size:11.5px;line-height:1.55;margin-top:3px}
 .tblwrap{overflow-x:auto}
 .foot{max-width:1060px;margin:0 auto;padding:34px 40px 56px;font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--muted)}
@@ -52,7 +52,7 @@ tbody td .small{display:block;color:var(--muted);font-size:11.5px;line-height:1.
 <body>
 <div class="nav"><a class="who" href="/about/">Siva Dheeraj</a><div class="links"><a href="/about/">About</a><a href="/blog/">Blog</a><a href="/portfolio/">Work</a><a href="/artifacts/">Artifacts</a><a href="/jobs/" class="on">Jobs</a></div></div>
 <div class="wrap">
-<div class="head"><h1>Job pipeline</h1><p class="bio">Every application, reply, funding round and role abroad in one place, with the confirmation behind each row. Updated through 2026-12-10T22:25:25+05:30. Counts include only named-role submissions confirmed on the employer side; founder notes and generic enquiries are logged separately.</p></div>
+<div class="head"><h1>Job pipeline</h1><p class="bio">Every application, reply, funding round and role abroad in one place, with the confirmation behind each row. Updated through 10 Dec 2026, 22:25 IST. Counts include only named-role submissions confirmed on the employer side; founder notes and generic enquiries are logged separately.</p></div>
 <div class="stats">
 <div class="stat"><div class="n">1</div><div class="l">Applications today</div><div class="s">2026-12-10: 1 portal, 0 research</div></div>
 <div class="stat"><div class="n">4</div><div class="l">Applications this week</div><div class="s">Mon 7 Dec to Thu 10 Dec</div></div>
@@ -66,7 +66,7 @@ tbody td .small{display:block;color:var(--muted);font-size:11.5px;line-height:1.
 <h2 class="sec">Applications<span class="c">239</span></h2>
 <p class="note">Today counts unique confirmation-supported submissions dated31 Oct2026, including4 flagged reviews (Solvative accuracy reconciliation,Norvia answer,Voired resume,Namekart availability).21 other records have no currently flagged review, not a guarantee of error-free answers. Older dates, unconfirmed attempts and follow-up screening are excluded. Evidence includes same-day confirmations and subsequ…</p>
 <input class="filter" data-t="Applications" placeholder="filter applications…" aria-label="filter Applications">
-<div class="tblwrap"><table><thead><tr><th>Company</th><th>Role</th><th>Date</th><th>Via</th><th>Confirmation and notes</th></tr></thead><tbody>
+<div class="tblwrap"><table><colgroup><col style="width:15%"><col style="width:22%"><col style="width:11%"><col style="width:12%"><col style="width:40%"></colgroup><thead><tr><th>Company</th><th>Role</th><th>Date</th><th>Via</th><th>Confirmation and notes</th></tr></thead><tbody>
 <tr><td class="co">Solvative</td><td>Full Stack Software Developer Intern 2026</td><td class="mono">Oct 31 09:53</td><td class="mono">portal (Breezy)</td><td><span class="small">confirmed; Original same-day confirmation recorded in the application note; not a fresh provider read.</span><span class="small">confirmation verified on employer site; correction email for parse errors drafted, not sent Original09:54 report records parsed end-date, blank duplicate education and title errors; correction was still unsent17:33. Later summary said closed but no resolution…</span></td></tr>
 <tr><td class="co">Upwind Security</td><td>Junior Cloud Security Validation Engineer (India)</td><td class="mono">Oct 31 10:59</td><td class="mono">portal (Comeet)</td><td><span class="small">confirmed; Original same-day confirmation recorded in the application note; not a fresh provider read.</span><span class="small">confirmation verified on upwind.io; also tracked as a company lead ($400M Series C) - single application, counted once</span></td></tr>
 <tr><td class="co">Yulu</td><td>Data Scientist (Req 157, Fresher, Bangalore)</td><td class="mono">Oct 31 12:40</td><td class="mono">portal (MyNextHire)</td><td><span class="small">confirmed; Original same-day confirmation recorded in the application note; not a fresh provider read.</span><span class="small">confirmation page &quot;We have received your application for Data Scientist (Requisition ID: 157)&quot;; optional Myra screening not started</span></td></tr>
@@ -310,7 +310,7 @@ tbody td .small{display:block;color:var(--muted);font-size:11.5px;line-height:1.
 <h2 class="sec">Replies<span class="c">32</span></h2>
 <p class="note">Verified reply records from synced mail; newest synced record 31 Oct 12:01 IST, so replies arriving after that are not covered here yet.</p>
 <input class="filter" data-t="Replies" placeholder="filter replies…" aria-label="filter Replies">
-<div class="tblwrap"><table><thead><tr><th>Date</th><th>From</th><th>Company / role</th><th>Type</th><th>Outcome</th></tr></thead><tbody>
+<div class="tblwrap"><table><colgroup><col style="width:11%"><col style="width:18%"><col style="width:18%"><col style="width:13%"><col style="width:40%"></colgroup><thead><tr><th>Date</th><th>From</th><th>Company / role</th><th>Type</th><th>Outcome</th></tr></thead><tbody>
 <tr><td class="mono">2026-12-10</td><td class="co">TheInterviews</td><td>TheInterviews · AI role</td><td class="mono">assessment_request</td><td>awaiting_user<span class="small">First-round AI video interview invite, 30 min technical theory. Deadline Sat Dec 12 9:44 AM IST. The user must open it himself.</span></td></tr>
 <tr><td class="mono">2026-12-10</td><td class="co">Cuemath</td><td>Cuemath · Generalist engineer</td><td class="mono">personal_reply</td><td>declined<span class="small">No current requirements, ticket closed.</span></td></tr>
 <tr><td class="mono">2026-12-09</td><td class="co">doola (CEO)</td><td>doola · Generalist</td><td class="mono">personal_reply</td><td>declined<span class="small">Decline: praised the Terminus tasks but not hiring for this role now.</span></td></tr>
@@ -346,7 +346,7 @@ tbody td .small{display:block;color:var(--muted);font-size:11.5px;line-height:1.
 </tbody></table></div>
 <h2 class="sec">Daily history<span class="c">36</span></h2>
 <input class="filter" data-t="Daily history" placeholder="filter daily history…" aria-label="filter Daily history">
-<div class="tblwrap"><table><thead><tr><th>Date</th><th>Jobs</th><th>Research</th><th>Portal</th><th>Qualifying total</th><th>Excluded</th></tr></thead><tbody>
+<div class="tblwrap"><table><colgroup><col style="width:11%"><col style="width:7%"><col style="width:9%"><col style="width:8%"><col style="width:13%"><col style="width:52%"></colgroup><thead><tr><th>Date</th><th>Jobs</th><th>Research</th><th>Portal</th><th>Qualifying total</th><th>Excluded</th></tr></thead><tbody>
 <tr><td class="mono">2026-12-09</td><td class="mono">0</td><td class="mono">0</td><td class="mono">0</td><td class="mono">0</td><td>Dec9 final: 0 applications from the execution lane (no bound owner route). Others&#x27; portal and email sends on the same day are unattributed and not counted.</td></tr>
 <tr><td class="mono">2026-12-08</td><td class="mono">1</td><td class="mono">0</td><td class="mono">1</td><td class="mono">1</td><td>Dec8 final: 1 portal application, Isomorph Founding Engineer (confirmed). Stimuler skipped as a duplicate of the Dec 3 send.</td></tr>
 <tr><td class="mono">2026-12-07</td><td class="mono">2</td><td class="mono">0</td><td class="mono">1</td><td class="mono">2</td><td>Dec7 final: Projection Labs (email) and Discovered Materials (Work at a Startup). Hevo Data not submitted (Lever refused the submit). Inferova confirmation form is a follow-up, not counted.</td></tr>
@@ -386,7 +386,7 @@ tbody td .small{display:block;color:var(--muted);font-size:11.5px;line-height:1.
 </tbody></table></div>
 <h2 class="sec">Funding<span class="c">714</span></h2>
 <input class="filter" data-t="Funding" placeholder="filter funding…" aria-label="filter Funding">
-<div class="tblwrap"><table><thead><tr><th>Company</th><th>Published</th><th>Detail</th></tr></thead><tbody>
+<div class="tblwrap"><table><colgroup><col style="width:34%"><col style="width:12%"><col style="width:54%"></colgroup><thead><tr><th>Company</th><th>Published</th><th>Detail</th></tr></thead><tbody>
 <tr><td class="co"><a href="https://tech.eu/2026/12/08/donna-secures-12m-series-a-to-expand-its-ai-powered-field-sales-platform-globally/" target="_blank" rel="noopener">Donna (AI field-sales platform) - $12M Series A</a></td><td class="mono">2026-12-08</td><td>$12M Series A, Dec 8 2026, per tech.eu and BM Magazine; company post not seen. Funding report only, no hiring role verified.</td></tr>
 <tr><td class="co"><a href="https://www.prnewswire.com/news-releases/ceres-emerges-from-stealth-with-65-million-to-break-the-power-consumption-and-performance-bottleneck-in-ai-data-centers-302960099.html" target="_blank" rel="noopener">Ceres (silicon photonic AI inference chip, Berkeley) - $65M Series A</a></td><td class="mono">2026-12-08</td><td>Emerged from stealth with $65M led by Maverick Silicon, with Sequoia and Micron Ventures (company release Dec 8; SiliconANGLE also reported). Stage &#x27;Series A&#x27; per Forbes via the sweep report; the company release says only &#x27;funding&#x27;, so check before using the stage word. Funding report only, no hiring role verified.</td></tr>
 <tr><td class="co"><a href="https://every.to/on-every/we-raised-17-5-million-to-make-you-and-your-team-ai-native" target="_blank" rel="noopener">Every (AI-native media and software, New York) - $17.5M Series A</a></td><td class="mono">2026-11-25</td><td>Company post: $17.5M Series A at a $110M post-money valuation, led by IA Ventures (Fortune also reported it Nov 25, 2026). Older than this week, added as a verified round. Funding report only, no hiring role verified.</td></tr>
@@ -1104,7 +1104,7 @@ tbody td .small{display:block;color:var(--muted);font-size:11.5px;line-height:1.
 </tbody></table></div>
 <h2 class="sec">Abroad<span class="c">36</span></h2>
 <input class="filter" data-t="Abroad" placeholder="filter abroad…" aria-label="filter Abroad">
-<div class="tblwrap"><table><thead><tr><th>Organisation</th><th>Role</th><th>Type</th><th>Location and dates</th><th>Sponsorship</th></tr></thead><tbody>
+<div class="tblwrap"><table><colgroup><col style="width:17%"><col style="width:22%"><col style="width:11%"><col style="width:34%"><col style="width:16%"></colgroup><thead><tr><th>Organisation</th><th>Role</th><th>Type</th><th>Location and dates</th><th>Sponsorship</th></tr></thead><tbody>
 <tr><td class="co">GovAI</td><td>UK Summer Fellowship 2027</td><td class="mono">Fellowship</td><td>London, in person full-time; 7 June - 27 August 2027.<span class="small">GBP 14,000 total for the 3-month fellowship, not annual salary.</span></td><td class="mono">confirmed</td></tr>
 <tr><td class="co">Cobblestone Energy</td><td>Commercial Graduate Scheme - Junior Data Scientist</td><td class="mono">Job</td><td>Dubai, UAE; full-time permanent, on-site. Start date not confirmed.<span class="small">USD 65,000 per year + performance bonus (bonus amount not stated).</span></td><td class="mono">confirmed</td></tr>
 <tr><td class="co">Optiver</td><td>Graduate Software Engineer</td><td class="mono">Job</td><td>Amsterdam, Netherlands. Graduation cohort August2024-August2027; start date not confirmed.<span class="small">Pay not stated. Not yet verified as meeting good-pay criterion.</span></td><td class="mono">confirmed</td></tr>
@@ -1145,7 +1145,7 @@ tbody td .small{display:block;color:var(--muted);font-size:11.5px;line-height:1.
 <h2 class="sec">Outreach log<span class="c">234</span></h2>
 <p class="note">Founder notes, investor notes, network applications and follow-ups. Not counted as applications. Contact addresses are not published.</p>
 <input class="filter" data-t="Outreach log" placeholder="filter outreach log…" aria-label="filter Outreach log">
-<div class="tblwrap"><table><thead><tr><th>When</th><th>Company</th><th>Kind</th><th>Status</th><th>Detail</th></tr></thead><tbody>
+<div class="tblwrap"><table><colgroup><col style="width:12%"><col style="width:18%"><col style="width:14%"><col style="width:9%"><col style="width:47%"></colgroup><thead><tr><th>When</th><th>Company</th><th>Kind</th><th>Status</th><th>Detail</th></tr></thead><tbody>
 <tr><td class="mono">10 Dec</td><td class="co">Krytheon (network application)</td><td class="mono">networking</td><td class="mono">Sent</td><td>Contact address on the company site. Not counted toward the founder or investor targets.</td></tr>
 <tr><td class="mono">10 Dec</td><td class="co">Curium (founder note)</td><td class="mono">funding_outreach</td><td class="mono">Bounced</td><td>Bounced: address not found.</td></tr>
 <tr><td class="mono">10 Dec</td><td class="co">Fenrock AI (founder note)</td><td class="mono">funding_outreach</td><td class="mono">Sent</td><td>Founder note from the personal Gmail account, sent-verified, delivery unproven.</td></tr>
@@ -1382,7 +1382,7 @@ tbody td .small{display:block;color:var(--muted);font-size:11.5px;line-height:1.
 <tr><td class="mono">31 Oct, 09:58</td><td class="co">Sentrial - Neel</td><td class="mono"></td><td class="mono">Sent</td><td>[email hidden] - &quot;Agent monitoring and evals at Sentrial&quot; - 31 Oct, 09:58 IST, from the eth account - REPEAT contact, first emailed 26 Oct, 10:01 IST</td></tr>
 </tbody></table></div>
 </div>
-<div class="foot">Generated 10 Dec 2026, 22:44 IST · Siva Dheeraj · job pipeline</div>
+<div class="foot">Generated 10 Dec 2026, 22:50 IST · Siva Dheeraj · job pipeline</div>
 <script>
 document.querySelectorAll('.filter').forEach(function(inp){
   inp.addEventListener('input', function(){
