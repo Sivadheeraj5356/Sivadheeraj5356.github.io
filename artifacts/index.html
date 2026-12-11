@@ -71,9 +71,9 @@ a{color:inherit}
 <div class="art">
 <span class="no">02</span>
 <div>
-<h2>gymnax: six merged fixes in Robert Lange's JAX RL environments</h2>
+<h2>gymnax: seven merged fixes in Robert Lange's JAX RL environments</h2>
 <div class="meta"><span class="tag">oss, merged</span>Nov to Dec 2026</div>
-<p>gymnax runs RL environments in JAX on GPU/TPU. #128: the vector wrapper shared one seed across batched environments, collapsing rollout diversity - added per-environment seeding. #129: the Brax adapter reported wrong vector dimensions and properties, breaking downstream wrappers - corrected the adapter. #130: multidimensional Box bounds were not broadcast during Gymnasium space conversion - broadcast them to the right shape. #131: the Gymnasium wrapper shared one metadata dict across environments, so one env's entries leaked into the rest - each environment now keeps independent metadata. #133 (merged Dec 10): the MNIST loader read image bytes as signed integers, so bright pixels wrapped negative and fell outside the declared observation range - they are read as unsigned now. #134 (merged Dec 10): the MemoryChain observation space started at 0 although the environment emits -1 for context bits - the lower bound is now -1. All six merged.</p>
+<p>gymnax runs RL environments in JAX on GPU/TPU. #128: the vector wrapper shared one seed across batched environments, collapsing rollout diversity - added per-environment seeding. #129: the Brax adapter reported wrong vector dimensions and properties, breaking downstream wrappers - corrected the adapter. #130: multidimensional Box bounds were not broadcast during Gymnasium space conversion - broadcast them to the right shape. #131: the Gymnasium wrapper shared one metadata dict across environments, so one env's entries leaked into the rest - each environment now keeps independent metadata. #133 (merged Dec 10): the MNIST loader read image bytes as signed integers, so bright pixels wrapped negative and fell outside the declared observation range - they are read as unsigned now. #134 (merged Dec 10): the MemoryChain observation space started at 0 although the environment emits -1 for context bits - the lower bound is now -1. #136 (merged Dec 11): the GaussianBandit environments declared a reward range of [0, num_actions] although their reward is any Gaussian float, and a time bound that ignored normalize_time, so normalized observations fell below the declared minimum - the reward bound now spans the float32 range and the time bound follows the setting. All seven merged.</p>
 <ul>
 <li>PR - <a href="https://github.com/RobertTLange/gymnax/pull/128" rel="noopener noreferrer" target="_blank">#128, per-environment seeds</a></li>
 <li>PR - <a href="https://github.com/RobertTLange/gymnax/pull/129" rel="noopener noreferrer" target="_blank">#129, Brax adapter dimensions</a></li>
@@ -81,6 +81,7 @@ a{color:inherit}
 <li>PR - <a href="https://github.com/RobertTLange/gymnax/pull/131" rel="noopener noreferrer" target="_blank">#131, independent wrapper metadata</a></li>
 <li>PR - <a href="https://github.com/RobertTLange/gymnax/pull/133" rel="noopener noreferrer" target="_blank">#133, unsigned MNIST pixel bytes</a></li>
 <li>PR - <a href="https://github.com/RobertTLange/gymnax/pull/134" rel="noopener noreferrer" target="_blank">#134, MemoryChain observation space bound</a></li>
+<li>PR - <a href="https://github.com/RobertTLange/gymnax/pull/136" rel="noopener noreferrer" target="_blank">#136, GaussianBandit observation space bounds</a></li>
 </ul>
 </div>
 </div>
@@ -88,6 +89,19 @@ a{color:inherit}
 
 <div class="art">
 <span class="no">03</span>
+<div>
+<h2>ShinkaEvolve #260: a run with no scored program no longer crashes the animation</h2>
+<div class="meta"><span class="tag">oss, merged</span>Dec 2026</div>
+<p>Sakana AI's ShinkaEvolve evolves programs with LLM mutation operators. Its best-path helper ran pandas' idxmax over the correct programs without checking that a score existed: a run that had not produced a correct program yet raised "attempt to get argmax of an empty sequence", and correct programs whose combined_score was all NaN raised KeyError: nan. The documented python -m shinka.plots.code_path_anim command died in that traceback. It now returns an empty path, the artifact writer skips a run with nothing to write, and the animation exits with a message that says why. Two regression tests fail on the previous code and pass with the fix. Merged by the repo owner the same day it was opened.</p>
+<ul>
+<li>PR - <a href="https://github.com/SakanaAI/ShinkaEvolve/pull/260" rel="noopener noreferrer" target="_blank">SakanaAI/ShinkaEvolve #260</a></li>
+</ul>
+</div>
+</div>
+
+
+<div class="art">
+<span class="no">04</span>
 <div>
 <h2>sample-factory #339: batch and action axes in deterministic tuple actions</h2>
 <div class="meta"><span class="tag">oss, merged</span>Nov 2026</div>
@@ -100,7 +114,7 @@ a{color:inherit}
 
 
 <div class="art">
-<span class="no">04</span>
+<span class="no">05</span>
 <div>
 <h2>braintrust-sdk-javascript #2767: serializing span-cache disk writes</h2>
 <div class="meta"><span class="tag">oss, merged</span>Nov 2026</div>
@@ -113,7 +127,7 @@ a{color:inherit}
 
 
 <div class="art">
-<span class="no">05</span>
+<span class="no">06</span>
 <div>
 <h2>EvalScope: three merged fixes in the perf benchmark runner</h2>
 <div class="meta"><span class="tag">oss, merged</span>Nov 2026</div>
@@ -128,7 +142,7 @@ a{color:inherit}
 
 
 <div class="art">
-<span class="no">06</span>
+<span class="no">07</span>
 <div>
 <h2>category_encoders: four merged fixes in leave-one-out and ordinal encoding</h2>
 <div class="meta"><span class="tag">oss, merged</span>Nov to Dec 2026</div>
@@ -144,7 +158,7 @@ a{color:inherit}
 
 
 <div class="art">
-<span class="no">07</span>
+<span class="no">08</span>
 <div>
 <h2>tianshou: two merged fixes in the PyTorch RL library</h2>
 <div class="meta"><span class="tag">oss, merged</span>Nov 2026</div>
@@ -158,7 +172,7 @@ a{color:inherit}
 
 
 <div class="art">
-<span class="no">08</span>
+<span class="no">09</span>
 <div>
 <h2>AI-Scientist-v3: pytest 9.2 startup crash in the test setup</h2>
 <div class="meta"><span class="tag">oss, merged</span>Dec 2026</div>
@@ -170,7 +184,7 @@ a{color:inherit}
 </div>
 
 <div class="art">
-<span class="no">09</span>
+<span class="no">10</span>
 <div>
 <h2>runable-resume-bench: crash and resume tests for long-running jobs</h2>
 <div class="meta"><span class="tag">benchmark</span>Oct 2026</div>
@@ -183,7 +197,7 @@ a{color:inherit}
 
 
 <div class="art">
-<span class="no">10</span>
+<span class="no">11</span>
 <div>
 <h2>terminus-logs: a catalog of 448 authored Terminal-Bench environments</h2>
 <div class="meta"><span class="tag">benchmark</span>Aug 2026</div>
@@ -195,7 +209,7 @@ a{color:inherit}
 </div>
 
 <div class="art">
-<span class="no">11</span>
+<span class="no">12</span>
 <div>
 <h2>phone-use: computer-use, but for Android</h2>
 <div class="meta"><span class="tag">system</span>Oct 2026</div>
@@ -207,7 +221,7 @@ a{color:inherit}
 </div>
 
 <div class="art">
-<span class="no">12</span>
+<span class="no">13</span>
 <div>
 <h2>tuneforge: a fine-tuning toolkit for open-weight LLMs</h2>
 <div class="meta"><span class="tag">tool</span>Nov 2026</div>
@@ -219,7 +233,7 @@ a{color:inherit}
 </div>
 
 <div class="art">
-<span class="no">13</span>
+<span class="no">14</span>
 <div>
 <h2>patchline: self-maintaining API clients</h2>
 <div class="meta"><span class="tag">tool</span>Nov 2026</div>
@@ -231,7 +245,7 @@ a{color:inherit}
 </div>
 
 <div class="art">
-<span class="no">14</span>
+<span class="no">15</span>
 <div>
 <h2>crux-creative-bench: an eval suite for ad-creative models</h2>
 <div class="meta"><span class="tag">benchmark</span>Oct 2026</div>
@@ -243,7 +257,7 @@ a{color:inherit}
 </div>
 
 <div class="art">
-<span class="no">15</span>
+<span class="no">16</span>
 <div>
 <h2>vela-scheduler-bench: a verifiable eval env for scheduling agents</h2>
 <div class="meta"><span class="tag">benchmark</span>Oct 2026</div>
@@ -257,7 +271,7 @@ a{color:inherit}
 
 
 <div class="art">
-<span class="no">16</span>
+<span class="no">17</span>
 <div>
 <h2>AgentForge: an agent builder with auto-grading</h2>
 <div class="meta"><span class="tag">system</span>2026</div>
@@ -271,7 +285,7 @@ a{color:inherit}
 
 
 <div class="art">
-<span class="no">17</span>
+<span class="no">18</span>
 <div>
 <h2>answerthis-citation-atlas: citation graphs from OpenAlex</h2>
 <div class="meta"><span class="tag">tool</span>Oct 2026</div>
@@ -284,7 +298,7 @@ a{color:inherit}
 
 
 <div class="art">
-<span class="no">18</span>
+<span class="no">19</span>
 <div>
 <h2>StockVaani: Indian-language voice order notes for small shops</h2>
 <div class="meta"><span class="tag">voice</span>Nov 2026</div>
@@ -297,7 +311,7 @@ a{color:inherit}
 
 
 <div class="art">
-<span class="no">19</span>
+<span class="no">20</span>
 <div>
 <h2>PlayGarden: 24 real-time multiplayer games</h2>
 <div class="meta"><span class="tag">live product</span>Nov 2026</div>
