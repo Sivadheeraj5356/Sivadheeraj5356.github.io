@@ -1,212 +1,436 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Artifacts · Siva Dheeraj</title><meta name="description" content="Software, agent benchmarks and merged open-source contributions.">
-<link rel="canonical" href="https://sivadheeraj5356.github.io/artifacts/"><link rel="stylesheet" href="/folio.css"></head>
-<body><header><a class="brand" href="/about/"><i></i>Siva Dheeraj</a><nav><a href="/about/">About</a><a aria-current="page" href="/artifacts/">Artifacts</a><a href="/portfolio/">Work</a><a href="/blog/">Blog</a></nav></header>
-<main>
-<section class="heading"><small>Engineering &amp; research</small><h1>Artifacts</h1>
-<p>Software I’ve built, experiments I’ve run and fixes I’ve contributed to open source.</p></section>
-<div class="tools"><nav><a href="#projects">Projects <b>21</b></a><a href="#merged">Merged PRs <b>36</b></a><a href="#archive">More work</a></nav><input hidden type="search" aria-label="Search all work" placeholder="Search all work"></div>
-<p id="empty" role="status" hidden>No matches. Try another name or technology.</p>
-<section id="projects"><h2>Projects</h2><div class="grid"><a class="entry" href="https://github.com/Sivadheeraj5356/agentforge"><span class="num">01</span><div><small>Agent evaluation</small><h3>AgentForge</h3><p>I built a runner with isolated Docker workers and hidden tests. I used it to test four agents over 1,000 rounds on long-horizon tasks.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="entry" href="https://github.com/Sivadheeraj5356/terminus-logs"><span class="num">02</span><div><small>Benchmark data</small><h3>Terminus Logs</h3><p>I indexed 448 terminal tasks and their revisions, including 19 multi-step environments, to trace each score back to the test that produced it.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="entry" href="https://github.com/Sivadheeraj5356/shellcode"><span class="num">03</span><div><small>Coding agents</small><h3>Shellcode</h3><p>Can an agent fix its own mistakes? In 32 Python trials, one retry with test feedback increased hidden-test passes from 24 to 26.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="entry" href="https://github.com/Sivadheeraj5356/runable-resume-bench"><span class="num">04</span><div><small>Reliability</small><h3>Runable Resume Bench</h3><p>I deliberately crash long-running workflows to test which steps resume and which side effects repeat.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="entry" href="https://github.com/Sivadheeraj5356/phone-use"><span class="num">05</span><div><small>Android agents</small><h3>Phone Use</h3><p>An interface that lets agents read a phone screen, act through ADB and hand control back to a person when needed.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="entry" href="https://github.com/Sivadheeraj5356/tuneforge"><span class="num">06</span><div><small>Model training</small><h3>TuneForge</h3><p>Tools to estimate GPU memory, fine-tune open models with QLoRA, evaluate results and export to GGUF.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="entry" href="https://github.com/Sivadheeraj5356/patchline"><span class="num">07</span><div><small>Developer tools</small><h3>Patchline</h3><p>Compares OpenAPI specifications, finds affected client code and drafts migrations for review.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="entry" href="https://github.com/Sivadheeraj5356/signaldesk-gtm"><span class="num">08</span><div><small>Product engineering</small><h3>SignalDesk</h3><p>A workspace for researching accounts, scoring leads and drafting outreach. A person approves each send.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="entry" href="https://github.com/Sivadheeraj5356/spectrum-sensing-cognitive-iot"><span class="num">09</span><div><small>Signal processing</small><h3>Cooperative spectrum sensing</h3><p>A Python simulation of how connected devices combine energy measurements to detect radio activity.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="entry" href="https://github.com/Sivadheeraj5356/vela-scheduler-bench"><span class="num">10</span><div><small>Agent evaluation · Archived</small><h3>Vela Scheduler Bench</h3><p>A scheduling environment with verifiable constraints for testing planning agents.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="entry" href="https://github.com/Sivadheeraj5356/crux-creative-bench"><span class="num">11</span><div><small>Model evaluation · Archived</small><h3>Crux Creative Bench</h3><p>An evaluation suite for models that generate advertising creative.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="entry" href="https://github.com/Sivadheeraj5356/answerthis-citation-atlas"><span class="num">12</span><div><small>Research tools · Archived</small><h3>Citation Atlas</h3><p>A map of citation relationships built from OpenAlex records.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="entry" href="https://github.com/Sivadheeraj5356/CodeDevIDE"><span class="num">13</span><div><small>Developer tools</small><h3>CodeDevIDE</h3><p>A browser workspace for generating and editing code from a written description.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
-<article class="entry"><span class="num">14</span><div><small>Voice interfaces</small><h3>StockVaani</h3><p>Voice order notes for small shops in Indian languages.</p></div></article>
-<a class="entry" href="https://playgarden-roan.vercel.app/"><span class="num">15</span><div><small>Multiplayer</small><h3>PlayGarden</h3><p>A collection of 24 real-time multiplayer browser games.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="entry" href="https://github.com/Sivadheeraj5356/primer"><span class="num">16</span><div><small>Education</small><h3>Primer</h3><p>An adaptive tutor for early reading, writing and arithmetic.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="entry" href="https://github.com/Sivadheeraj5356/mock-ai"><span class="num">17</span><div><small>Education</small><h3>Mock AI</h3><p>Practice interviews with generated questions and feedback.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="entry" href="https://github.com/Sivadheeraj5356/orbit-explorer"><span class="num">18</span><div><small>Visualization</small><h3>Orbit Explorer</h3><p>An interactive 3D tour of the solar system.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="entry" href="https://github.com/Sivadheeraj5356/quizsift"><span class="num">19</span><div><small>Education</small><h3>QuizSift</h3><p>A quiz builder with automatic scoring.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="entry" href="https://github.com/Sivadheeraj5356/nitya"><span class="num">20</span><div><small>Voice interfaces</small><h3>Nitya</h3><p>A daily Bhagavad Gita reading experience with speech input and playback.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="entry" href="https://github.com/Sivadheeraj5356/3d-portfolio"><span class="num">21</span><div><small>Interactive web</small><h3>3D portfolio</h3><p>An alternative way to explore my work in a three-dimensional space.</p></div><span class="arrow" aria-hidden="true">↗</span></a></div></section>
-<section id="merged"><h2>Merged pull requests</h2><p>36 public merges across 14 upstream repositories. Ranked by impact on results, reliability and reproducibility.</p>
-<a class="entry pull" href="https://github.com/thu-ml/tianshou/pull/1394"><span class="num">01</span><div><small>Tianshou <b>#1394</b></small><h3>Made prioritized replay sampling respect the buffer’s random seed</h3></div><time datetime="2026-12-22">2026-12</time><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="entry pull" href="https://github.com/Farama-Foundation/Minigrid/pull/548"><span class="num">02</span><div><small>Minigrid <b>#548</b></small><h3>Fixed a hang when placing goals on grids larger than 16 × 16</h3></div><time datetime="2026-11-03">2026-11</time><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="entry pull" href="https://github.com/modelscope/evalscope/pull/2115"><span class="num">03</span><div><small>EvalScope <b>#2115</b></small><h3>Stopped incomplete response streams from counting as successful runs</h3></div><time datetime="2026-11-19">2026-11</time><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="entry pull" href="https://github.com/alex-petrenko/sample-factory/pull/339"><span class="num">04</span><div><small>Sample Factory <b>#339</b></small><h3>Kept batch and action dimensions separate for deterministic tuple actions</h3></div><time datetime="2026-11-28">2026-11</time><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="entry pull" href="https://github.com/braintrustdata/braintrust-sdk-javascript/pull/2767"><span class="num">05</span><div><small>Braintrust JS SDK <b>#2767</b></small><h3>Serialized disk writes to the span cache</h3></div><time datetime="2026-11-23">2026-11</time><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="entry pull" href="https://github.com/TTomilin/MEAL/pull/15"><span class="num">06</span><div><small>MEAL <b>#15</b></small><h3>Corrected learning curve area calculations and skipped missing transfer windows</h3></div><time datetime="2026-12-22">2026-12</time><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="entry pull" href="https://github.com/RobertTLange/gymnax/pull/139"><span class="num">07</span><div><small>Gymnax <b>#139</b></small><h3>Seeded the Gymnasium random number generator on reset</h3></div><time datetime="2026-12-15">2026-12</time><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="entry pull" href="https://github.com/Farama-Foundation/Metaworld/pull/618"><span class="num">08</span><div><small>Metaworld <b>#618</b></small><h3>Refreshed the initial observation when resetting the window-close task</h3></div><time datetime="2026-12-18">2026-12</time><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="entry pull" href="https://github.com/scikit-learn-contrib/category_encoders/pull/581"><span class="num">09</span><div><small>Category Encoders <b>#581</b></small><h3>Preserved integer category labels beyond floating-point precision</h3></div><time datetime="2026-11-29">2026-11</time><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="entry pull" href="https://github.com/modelscope/evalscope/pull/2221"><span class="num">10</span><div><small>EvalScope <b>#2221</b></small><h3>Kept all request fields when benchmarking the Responses API</h3></div><time datetime="2026-11-27">2026-11</time><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="entry pull" href="https://github.com/RobertTLange/gymnax/pull/133"><span class="num">11</span><div><small>Gymnax <b>#133</b></small><h3>Fixed the MNIST loader so bright pixels no longer become negative values</h3></div><time datetime="2026-12-10">2026-12</time><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="entry pull" href="https://github.com/thu-ml/tianshou/pull/1326"><span class="num">12</span><div><small>Tianshou <b>#1326</b></small><h3>Stored the initial standard deviation as variance in running statistics</h3></div><time datetime="2026-11-28">2026-11</time><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="entry pull" href="https://github.com/RobertTLange/gymnax/pull/128"><span class="num">13</span><div><small>Gymnax <b>#128</b></small><h3>Added independent seeds for parallel environments</h3></div><time datetime="2026-11-22">2026-11</time><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="entry pull" href="https://github.com/RobertTLange/gymnax/pull/129"><span class="num">14</span><div><small>Gymnax <b>#129</b></small><h3>Corrected vector dimensions and properties in the Brax adapter</h3></div><time datetime="2026-11-23">2026-11</time><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="entry pull" href="https://github.com/SakanaAI/ShinkaEvolve/pull/260"><span class="num">15</span><div><small>ShinkaEvolve <b>#260</b></small><h3>Stopped plots from tracing a best path when no correct program has a score</h3></div><time datetime="2026-12-11">2026-12</time><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="entry pull" href="https://github.com/MSKazemi/aobench/pull/117"><span class="num">16</span><div><small>AOBench <b>#117</b></small><h3>Tested seeded resets and isolation between episodes</h3></div><time datetime="2026-12-22">2026-12</time><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="entry pull" href="https://github.com/scikit-learn-contrib/category_encoders/pull/644"><span class="num">17</span><div><small>Category Encoders <b>#644</b></small><h3>Preserved fitted column order when passing columns through unchanged</h3></div><time datetime="2026-12-21">2026-12</time><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="entry pull" href="https://github.com/thu-ml/tianshou/pull/1322"><span class="num">18</span><div><small>Tianshou <b>#1322</b></small><h3>Excluded missing values from moving averages</h3></div><time datetime="2026-11-26">2026-11</time><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="entry pull" href="https://github.com/RobertTLange/gymnax/pull/143"><span class="num">19</span><div><small>Gymnax <b>#143</b></small><h3>Declared same-step autoreset behavior in the vector wrapper</h3></div><time datetime="2026-12-22">2026-12</time><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="entry pull" href="https://github.com/modelscope/evalscope/pull/2231"><span class="num">20</span><div><small>EvalScope <b>#2231</b></small><h3>Handled scalar JSON values as plain text in line-by-line prompts</h3></div><time datetime="2026-11-27">2026-11</time><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="entry pull" href="https://github.com/scikit-learn-contrib/category_encoders/pull/576"><span class="num">21</span><div><small>Category Encoders <b>#576</b></small><h3>Handled missing integer categories in leave-one-out encoding</h3></div><time datetime="2026-11-26">2026-11</time><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="entry pull" href="https://github.com/scikit-learn-contrib/category_encoders/pull/572"><span class="num">22</span><div><small>Category Encoders <b>#572</b></small><h3>Handled unseen labels of mixed types in leave-one-out encoding</h3></div><time datetime="2026-11-23">2026-11</time><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="entry pull" href="https://github.com/scikit-learn-contrib/category_encoders/pull/577"><span class="num">23</span><div><small>Category Encoders <b>#577</b></small><h3>Preserved category types in leave-one-out mappings</h3></div><time datetime="2026-12-06">2026-12</time><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="entry pull" href="https://github.com/RobertTLange/gymnax/pull/130"><span class="num">24</span><div><small>Gymnax <b>#130</b></small><h3>Broadcast multidimensional bounds when converting Box spaces</h3></div><time datetime="2026-11-27">2026-11</time><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="entry pull" href="https://github.com/RobertTLange/gymnax/pull/138"><span class="num">25</span><div><small>Gymnax <b>#138</b></small><h3>Returned NumPy values from Gymnasium wrappers</h3></div><time datetime="2026-12-14">2026-12</time><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="entry pull" href="https://github.com/RobertTLange/gymnax/pull/131"><span class="num">26</span><div><small>Gymnax <b>#131</b></small><h3>Kept metadata independent across environments</h3></div><time datetime="2026-11-27">2026-11</time><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="entry pull" href="https://github.com/RobertTLange/gymnax/pull/134"><span class="num">27</span><div><small>Gymnax <b>#134</b></small><h3>Corrected the lower bound for MemoryChain observations</h3></div><time datetime="2026-12-10">2026-12</time><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="entry pull" href="https://github.com/RobertTLange/gymnax/pull/136"><span class="num">28</span><div><small>Gymnax <b>#136</b></small><h3>Corrected GaussianBandit observation bounds</h3></div><time datetime="2026-12-11">2026-12</time><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="entry pull" href="https://github.com/RobertTLange/gymnax/pull/140"><span class="num">29</span><div><small>Gymnax <b>#140</b></small><h3>Matched the Catch observation space to its float32 values</h3></div><time datetime="2026-12-15">2026-12</time><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="entry pull" href="https://github.com/RobertTLange/gymnax/pull/141"><span class="num">30</span><div><small>Gymnax <b>#141</b></small><h3>Declared FourRooms coordinates as int32</h3></div><time datetime="2026-12-15">2026-12</time><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="entry pull" href="https://github.com/SakanaAI/AI-Scientist-v3/pull/14"><span class="num">31</span><div><small>AI-Scientist-v3 <b>#14</b></small><h3>Updated test setup for the pytest 9.2 registration argument</h3></div><time datetime="2026-12-09">2026-12</time><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="entry pull" href="https://github.com/wshobson/agents/pull/910"><span class="num">32</span><div><small>wshobson / agents <b>#910</b></small><h3>Corrected the Python SDK patching example in the Temporal guide</h3></div><time datetime="2026-12-21">2026-12</time><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="entry pull" href="https://github.com/Farama-Foundation/Minigrid/pull/546"><span class="num">33</span><div><small>Minigrid <b>#546</b></small><h3>Fixed Windows installs by reading the README as UTF-8</h3></div><time datetime="2026-11-14">2026-11</time><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="entry pull" href="https://github.com/Spring-Fiesta/frontend-2024/pull/8"><span class="num">34</span><div><small>Spring Fiesta <b>#8</b></small><h3>Built the sponsors page and footer</h3></div><time datetime="2025-04-01">2025-04</time><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="entry pull" href="https://github.com/Spring-Fiesta/frontend-2024/pull/11"><span class="num">35</span><div><small>Spring Fiesta <b>#11</b></small><h3>Added sponsor images and updated the footer</h3></div><time datetime="2025-04-02">2025-04</time><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="entry pull" href="https://github.com/Spring-Fiesta/frontend-2024/pull/18"><span class="num">36</span><div><small>Spring Fiesta <b>#18</b></small><h3>Updated the event logo</h3></div><time datetime="2025-04-09">2025-04</time><span class="arrow" aria-hidden="true">↗</span></a></section>
-<section id="archive"><h2>More work</h2><p>Other public repositories, including early experiments and archived projects.</p><details><summary>Browse 143 repositories</summary><div class="more"><a href="https://github.com/Sivadheeraj5356/employWise">employWise</a>
-<a href="https://github.com/Sivadheeraj5356/FakeStore">FakeStore</a>
-<a href="https://github.com/Sivadheeraj5356/finch-project">finch-project</a>
-<a href="https://github.com/Sivadheeraj5356/fintrack">fintrack</a>
-<a href="https://github.com/Sivadheeraj5356/google-meet-ui">google-meet-ui</a>
-<a href="https://github.com/Sivadheeraj5356/india-in-data">india-in-data</a>
-<a href="https://github.com/Sivadheeraj5356/Memories">Memories</a>
-<a href="https://github.com/Sivadheeraj5356/omnisync">omnisync</a>
-<a href="https://github.com/Sivadheeraj5356/openfield">openfield</a>
-<a href="https://github.com/Sivadheeraj5356/paytm-project">paytm-project</a>
-<a href="https://github.com/Sivadheeraj5356/pomodoro-app">pomodoro-app</a>
-<a href="https://github.com/Sivadheeraj5356/popX">popX</a>
-<a href="https://github.com/Sivadheeraj5356/portfolio">portfolio</a>
-<a href="https://github.com/Sivadheeraj5356/round-coupon-carousel">round-coupon-carousel</a>
-<a href="https://github.com/Sivadheeraj5356/sutrawears-demo">sutrawears-demo</a>
-<a href="https://github.com/Sivadheeraj5356/task-manager">task-manager</a>
-<a href="https://github.com/Sivadheeraj5356/todo-project">todo-project</a>
-<a href="https://github.com/Sivadheeraj5356/todo-tasks">todo-tasks</a>
-<a href="https://github.com/Sivadheeraj5356/Tutor-AI">Tutor-AI</a>
-<a href="https://github.com/Sivadheeraj5356/academy-rag-regression-gate">academy-rag-regression-gate</a>
-<a href="https://github.com/Sivadheeraj5356/Admin-Dashboard">Admin-Dashboard</a>
-<a href="https://github.com/Sivadheeraj5356/agent-env-spec-check">agent-env-spec-check</a>
-<a href="https://github.com/Sivadheeraj5356/agentic-run-auditor">agentic-run-auditor</a>
-<a href="https://github.com/Sivadheeraj5356/agoda-booking-replay-guard">agoda-booking-replay-guard</a>
-<a href="https://github.com/Sivadheeraj5356/ainyx-backend-change-check">ainyx-backend-change-check</a>
-<a href="https://github.com/Sivadheeraj5356/aixel-notes-api">aixel-notes-api</a>
-<a href="https://github.com/Sivadheeraj5356/ala-web-qa">ala-web-qa</a>
-<a href="https://github.com/Sivadheeraj5356/alt-ai-interaction-check">alt-ai-interaction-check</a>
-<a href="https://github.com/Sivadheeraj5356/amoh-trace-contract">amoh-trace-contract</a>
-<a href="https://github.com/Sivadheeraj5356/arcfront-record-audit">arcfront-record-audit</a>
-<a href="https://github.com/Sivadheeraj5356/autter-merge-gate-check">autter-merge-gate-check</a>
-<a href="https://github.com/Sivadheeraj5356/babou-launch-readiness-check">babou-launch-readiness-check</a>
-<a href="https://github.com/Sivadheeraj5356/banyan-agent-quality-gate">banyan-agent-quality-gate</a>
-<a href="https://github.com/Sivadheeraj5356/betterdb-agent-memory-check">betterdb-agent-memory-check</a>
-<a href="https://github.com/Sivadheeraj5356/billcit-invoice-stock-check">billcit-invoice-stock-check</a>
-<a href="https://github.com/Sivadheeraj5356/boxxkite-run-coverage">boxxkite-run-coverage</a>
-<a href="https://github.com/Sivadheeraj5356/cars24-shortlist-lab">cars24-shortlist-lab</a>
-<a href="https://github.com/Sivadheeraj5356/circle-listing-trust-check">circle-listing-trust-check</a>
-<a href="https://github.com/Sivadheeraj5356/cirqllabs-pipeline-quality">cirqllabs-pipeline-quality</a>
-<a href="https://github.com/Sivadheeraj5356/cloud-counselage-release-qa">cloud-counselage-release-qa</a>
-<a href="https://github.com/Sivadheeraj5356/cogniify-ai-delivery-check">cogniify-ai-delivery-check</a>
-<a href="https://github.com/Sivadheeraj5356/confido-agent-safety-check">confido-agent-safety-check</a>
-<a href="https://github.com/Sivadheeraj5356/cwai-agent-run-audit">cwai-agent-run-audit</a>
-<a href="https://github.com/Sivadheeraj5356/cyberatlas-exposure-surface-check">cyberatlas-exposure-surface-check</a>
-<a href="https://github.com/Sivadheeraj5356/darukaa-nature-ml-evidence-check">darukaa-nature-ml-evidence-check</a>
-<a href="https://github.com/Sivadheeraj5356/datamint-extraction-schema-check">datamint-extraction-schema-check</a>
-<a href="https://github.com/Sivadheeraj5356/datawise-quality-lens">datawise-quality-lens</a>
-<a href="https://github.com/Sivadheeraj5356/decimeshi-response-gate">decimeshi-response-gate</a>
-<a href="https://github.com/Sivadheeraj5356/devtrack-shipcheck">devtrack-shipcheck</a>
-<a href="https://github.com/Sivadheeraj5356/dheeraj.github.io">dheeraj.github.io</a>
-<a href="https://github.com/Sivadheeraj5356/discovered-verifiable-task-check">discovered-verifiable-task-check</a>
-<a href="https://github.com/Sivadheeraj5356/drivetrain-fpna-agent-eval-check">drivetrain-fpna-agent-eval-check</a>
-<a href="https://github.com/Sivadheeraj5356/easecloud-platform-config-check">easecloud-platform-config-check</a>
-<a href="https://github.com/Sivadheeraj5356/ecomsuite-marketplace-ai-check">ecomsuite-marketplace-ai-check</a>
-<a href="https://github.com/Sivadheeraj5356/eigent-reward-audit">eigent-reward-audit</a>
-<a href="https://github.com/Sivadheeraj5356/emenify-support-routing">emenify-support-routing</a>
-<a href="https://github.com/Sivadheeraj5356/enlight-lab-agent-ops">enlight-lab-agent-ops</a>
-<a href="https://github.com/Sivadheeraj5356/enterpret-evidence-audit">enterpret-evidence-audit</a>
-<a href="https://github.com/Sivadheeraj5356/fask-support-triage">fask-support-triage</a>
-<a href="https://github.com/Sivadheeraj5356/gitlab-ci-triage">gitlab-ci-triage</a>
-<a href="https://github.com/Sivadheeraj5356/gnani-voice-ops-line">gnani-voice-ops-line</a>
-<a href="https://github.com/Sivadheeraj5356/gopratle-requirements">gopratle-requirements</a>
-<a href="https://github.com/Sivadheeraj5356/helioai-shopify-agent-guardrail-check">helioai-shopify-agent-guardrail-check</a>
-<a href="https://github.com/Sivadheeraj5356/hellyeah-campaign-sim">hellyeah-campaign-sim</a>
-<a href="https://github.com/Sivadheeraj5356/holiday-world-content-launch">holiday-world-content-launch</a>
-<a href="https://github.com/Sivadheeraj5356/hvk-service-desk">hvk-service-desk</a>
-<a href="https://github.com/Sivadheeraj5356/inferova-ml-release-check">inferova-ml-release-check</a>
-<a href="https://github.com/Sivadheeraj5356/infystrat-api-design-check">infystrat-api-design-check</a>
-<a href="https://github.com/Sivadheeraj5356/isomorph-builder-governance-check">isomorph-builder-governance-check</a>
-<a href="https://github.com/Sivadheeraj5356/iterative-rollout-audit">iterative-rollout-audit</a>
-<a href="https://github.com/Sivadheeraj5356/karya-annotation-qc">karya-annotation-qc</a>
-<a href="https://github.com/Sivadheeraj5356/klatch-label-qa">klatch-label-qa</a>
-<a href="https://github.com/Sivadheeraj5356/kodryx-rag-contract-check">kodryx-rag-contract-check</a>
-<a href="https://github.com/Sivadheeraj5356/kraftors-review-gate">kraftors-review-gate</a>
-<a href="https://github.com/Sivadheeraj5356/kulfi-game-release-check">kulfi-game-release-check</a>
-<a href="https://github.com/Sivadheeraj5356/kyra-openloop-triage">kyra-openloop-triage</a>
-<a href="https://github.com/Sivadheeraj5356/logen-generated-app-production-check">logen-generated-app-production-check</a>
-<a href="https://github.com/Sivadheeraj5356/loop-restaurant-release-check">loop-restaurant-release-check</a>
-<a href="https://github.com/Sivadheeraj5356/mactores-agent-delivery-trace-check">mactores-agent-delivery-trace-check</a>
-<a href="https://github.com/Sivadheeraj5356/merkle-screening-rules">merkle-screening-rules</a>
-<a href="https://github.com/Sivadheeraj5356/metasys-data-pipeline-qa">metasys-data-pipeline-qa</a>
-<a href="https://github.com/Sivadheeraj5356/mixrank-crawl-qa">mixrank-crawl-qa</a>
-<a href="https://github.com/Sivadheeraj5356/mylegalpal-contract-clause-check">mylegalpal-contract-clause-check</a>
-<a href="https://github.com/Sivadheeraj5356/nablon-tool-evals">nablon-tool-evals</a>
-<a href="https://github.com/Sivadheeraj5356/narrative-review-gate">narrative-review-gate</a>
-<a href="https://github.com/Sivadheeraj5356/neutals-task-preflight">neutals-task-preflight</a>
-<a href="https://github.com/Sivadheeraj5356/npmedtech-clinical-text-bench">npmedtech-clinical-text-bench</a>
-<a href="https://github.com/Sivadheeraj5356/nura-deal-document-check">nura-deal-document-check</a>
-<a href="https://github.com/Sivadheeraj5356/oculon-planning-agent-check">oculon-planning-agent-check</a>
-<a href="https://github.com/Sivadheeraj5356/opalcode-extraction-evals">opalcode-extraction-evals</a>
-<a href="https://github.com/Sivadheeraj5356/outcom-integration-reconciliation-check">outcom-integration-reconciliation-check</a>
-<a href="https://github.com/Sivadheeraj5356/outcom-retrieval-release-check">outcom-retrieval-release-check</a>
-<a href="https://github.com/Sivadheeraj5356/outmarket-insurance-evidence-check">outmarket-insurance-evidence-check</a>
-<a href="https://github.com/Sivadheeraj5356/pantproject-measurement-check">pantproject-measurement-check</a>
-<a href="https://github.com/Sivadheeraj5356/parallelloop-workflow-gate-check">parallelloop-workflow-gate-check</a>
-<a href="https://github.com/Sivadheeraj5356/parking-function-excedances-counterexample">parking-function-excedances-counterexample</a>
-<a href="https://github.com/Sivadheeraj5356/peakflo-voice-agent-qa">peakflo-voice-agent-qa</a>
-<a href="https://github.com/Sivadheeraj5356/ploid-cli-contract-check">ploid-cli-contract-check</a>
-<a href="https://github.com/Sivadheeraj5356/plura-web">plura-web</a>
-<a href="https://github.com/Sivadheeraj5356/pmg-food-factory-check">pmg-food-factory-check</a>
-<a href="https://github.com/Sivadheeraj5356/pramaana-claim-trace-gate">pramaana-claim-trace-gate</a>
-<a href="https://github.com/Sivadheeraj5356/projection-eval-fixture-audit">projection-eval-fixture-audit</a>
-<a href="https://github.com/Sivadheeraj5356/provision-policy-eval-gate">provision-policy-eval-gate</a>
-<a href="https://github.com/Sivadheeraj5356/purna-scientific-evidence-gate">purna-scientific-evidence-gate</a>
-<a href="https://github.com/Sivadheeraj5356/qcentrio-intake-gate">qcentrio-intake-gate</a>
-<a href="https://github.com/Sivadheeraj5356/quill-report-config-check">quill-report-config-check</a>
-<a href="https://github.com/Sivadheeraj5356/react">react</a>
-<a href="https://github.com/Sivadheeraj5356/rentok-rent-collection-check">rentok-rent-collection-check</a>
-<a href="https://github.com/Sivadheeraj5356/revolut-ai-reply-eval">revolut-ai-reply-eval</a>
-<a href="https://github.com/Sivadheeraj5356/saap-citation-gate">saap-citation-gate</a>
-<a href="https://github.com/Sivadheeraj5356/scalejobs-application-readiness">scalejobs-application-readiness</a>
-<a href="https://github.com/Sivadheeraj5356/scandum-handoff-check">scandum-handoff-check</a>
-<a href="https://github.com/Sivadheeraj5356/scoutip-patent-rag-grounding-check">scoutip-patent-rag-grounding-check</a>
-<a href="https://github.com/Sivadheeraj5356/scrimdata-env-check">scrimdata-env-check</a>
-<a href="https://github.com/Sivadheeraj5356/searching-for-teammates">searching-for-teammates</a>
-<a href="https://github.com/Sivadheeraj5356/sentinel-osint-alert-check">sentinel-osint-alert-check</a>
-<a href="https://github.com/Sivadheeraj5356/sentinel-osint-alert-checksentinel-osint-alert-check">sentinel-osint-alert-checksentinel-osint-alert-check</a>
-<a href="https://github.com/Sivadheeraj5356/skylarq-signal-qa">skylarq-signal-qa</a>
-<a href="https://github.com/Sivadheeraj5356/sneakerdrop">sneakerdrop</a>
-<a href="https://github.com/Sivadheeraj5356/snezzi-citation-planner">snezzi-citation-planner</a>
-<a href="https://github.com/Sivadheeraj5356/steadyworks-state-verifier">steadyworks-state-verifier</a>
-<a href="https://github.com/Sivadheeraj5356/streakboard-khel">streakboard-khel</a>
-<a href="https://github.com/Sivadheeraj5356/stylumia-trend-signal-eval">stylumia-trend-signal-eval</a>
-<a href="https://github.com/Sivadheeraj5356/sweety-glucose-tracker">sweety-glucose-tracker</a>
-<a href="https://github.com/Sivadheeraj5356/synthium-labs-assignment">synthium-labs-assignment</a>
-<a href="https://github.com/Sivadheeraj5356/tantech-reel-brief">tantech-reel-brief</a>
-<a href="https://github.com/Sivadheeraj5356/taskwiser-hiring-funnel-qa">taskwiser-hiring-funnel-qa</a>
-<a href="https://github.com/Sivadheeraj5356/tesseract-rag-preflight">tesseract-rag-preflight</a>
-<a href="https://github.com/Sivadheeraj5356/thommidhi-calibration-check">thommidhi-calibration-check</a>
-<a href="https://github.com/Sivadheeraj5356/tndrr-tender-rag-auditor">tndrr-tender-rag-auditor</a>
-<a href="https://github.com/Sivadheeraj5356/toolsbots-release-readiness">toolsbots-release-readiness</a>
-<a href="https://github.com/Sivadheeraj5356/trackerbot-tracking-timeline-check">trackerbot-tracking-timeline-check</a>
-<a href="https://github.com/Sivadheeraj5356/trexo-tool-harness">trexo-tool-harness</a>
-<a href="https://github.com/Sivadheeraj5356/ubisar-workflow-acceptance">ubisar-workflow-acceptance</a>
-<a href="https://github.com/Sivadheeraj5356/udyaibase-ecosystem-board">udyaibase-ecosystem-board</a>
-<a href="https://github.com/Sivadheeraj5356/unit-lint">unit-lint</a>
-<a href="https://github.com/Sivadheeraj5356/unitone-gap-prototype-check">unitone-gap-prototype-check</a>
-<a href="https://github.com/Sivadheeraj5356/vancor-execution-gate">vancor-execution-gate</a>
-<a href="https://github.com/Sivadheeraj5356/vedron-trajectory-contract-audit">vedron-trajectory-contract-audit</a>
-<a href="https://github.com/Sivadheeraj5356/velqumi-brief-quality-gate">velqumi-brief-quality-gate</a>
-<a href="https://github.com/Sivadheeraj5356/vortizo-workflow-replay-guard">vortizo-workflow-replay-guard</a>
-<a href="https://github.com/Sivadheeraj5356/weekday-fit-check">weekday-fit-check</a>
-<a href="https://github.com/Sivadheeraj5356/x1-trial-replay-guard">x1-trial-replay-guard</a></div></details></section>
-<script src="/artifacts/filter.js" defer></script></main><footer><a href="mailto:sivadheeraj5356@gmail.com">sivadheeraj5356@gmail.com</a><a href="https://github.com/Sivadheeraj5356">GitHub ↗</a><a href="https://www.linkedin.com/in/sivadheeraj">LinkedIn ↗</a></footer></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Artifacts | Siva Dheeraj</title>
+<meta name="description" content="Artifacts by Siva Dheeraj: merged upstream PRs, benchmarks, tools and live products, each with its evidence linked.">
+<link rel="canonical" href="https://sivadheeraj5356.github.io/artifacts/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:ital,wght@0,400;0,600;0,700;0,800;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='5' fill='%2317150F'/%3E%3C/svg%3E">
+<style>
+:root{--paper:#FFFFFF;--ink:#17150F;--ink2:#232014;--muted:#6E6A5E;--line:#E8E4DA}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:'Sora',sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+::selection{background:var(--ink);color:var(--paper)}
+a{color:inherit}
+.nav{max-width:1060px;margin:0 auto;padding:26px 40px 0;display:flex;justify-content:space-between;align-items:baseline}
+.nav .who{font-size:14px;font-weight:700;letter-spacing:-.01em;text-decoration:none}
+.nav .links a{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--muted);text-decoration:none;margin-left:22px;transition:color .2s}
+.nav .links a:hover{color:var(--ink)}
+.nav .links a.on{color:var(--ink);border-bottom:1px solid var(--ink);padding-bottom:2px}
+.wrap{max-width:1060px;margin:0 auto;padding:0 40px}
+@media(max-width:820px){.nav{padding:20px 24px 0}.wrap{padding:0 24px}}
+
+.head{padding:clamp(40px,8vh,80px) 0 10px;max-width:640px}
+.head h1{font-size:clamp(28px,2.6vw,34px);font-weight:800;letter-spacing:-.02em}
+.head .bio{margin-top:16px;font-size:15px;line-height:1.7;color:var(--muted)}
+
+.alist{margin-top:36px;border-top:1px solid var(--line)}
+.art{display:grid;grid-template-columns:56px 1fr;gap:20px;padding:30px 0;border-bottom:1px solid var(--line)}
+.art .no{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--muted);padding-top:5px}
+.art h2{font-size:18px;font-weight:700;letter-spacing:-.01em;line-height:1.35}
+.art .meta{margin-top:6px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.art .meta .tag{border:1px solid var(--line);border-radius:999px;padding:2px 10px;margin-right:8px}
+.art p{margin-top:12px;font-size:14.5px;line-height:1.75;color:var(--ink2);max-width:62ch}
+.art ul{list-style:none;margin-top:12px}
+.art li{margin-top:6px;font-family:'JetBrains Mono',monospace;font-size:12.5px;color:var(--muted)}
+.art li a{color:var(--ink);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;transition:color .2s}
+.art li a:hover{color:var(--muted)}
+@media(max-width:640px){.art{grid-template-columns:1fr;gap:8px}.art .no{padding-top:0}}
+.foot{max-width:1060px;margin:0 auto;padding:34px 40px 56px;font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--muted)}
+@media(max-width:820px){.foot{padding:28px 24px 48px}}
+</style>
+</head>
+<body>
+<div class="nav"><a class="who" href="/about/">Siva Dheeraj</a><div class="links"><a href="/about/">About</a><a href="/blog/">Blog</a><a href="/portfolio/">Work</a><a href="/artifacts/" class="on">Artifacts</a></div></div>
+<div class="wrap">
+<div class="head">
+<h1>Artifacts</h1>
+<p class="bio">36 merged pull requests across 14 repositories. Start with the fixes below or jump to my <a href="#projects">projects and benchmarks</a>.</p>
+</div>
+<div class="alist" id="merged">
+
+<div class="art" id="repo-1">
+<span class="no">01</span>
+<div>
+<h2>Tianshou</h2>
+<div class="meta"><span class="tag">OSS, merged</span></div>
+<ul>
+<li><a href="https://github.com/thu-ml/tianshou/pull/1394">#1394 · Made prioritized replay sampling respect the buffer’s random seed</a></li>
+<li><a href="https://github.com/thu-ml/tianshou/pull/1326">#1326 · Stored the initial standard deviation as variance in running statistics</a></li>
+<li><a href="https://github.com/thu-ml/tianshou/pull/1322">#1322 · Excluded missing values from moving averages</a></li>
+</ul>
+</div>
+</div>
+
+<div class="art" id="repo-2">
+<span class="no">02</span>
+<div>
+<h2>Minigrid</h2>
+<div class="meta"><span class="tag">OSS, merged</span></div>
+<ul>
+<li><a href="https://github.com/Farama-Foundation/Minigrid/pull/548">#548 · Fixed a hang when placing goals on grids larger than 16 × 16</a></li>
+<li><a href="https://github.com/Farama-Foundation/Minigrid/pull/546">#546 · Fixed Windows installs by reading the README as UTF-8</a></li>
+</ul>
+</div>
+</div>
+
+<div class="art" id="repo-3">
+<span class="no">03</span>
+<div>
+<h2>EvalScope</h2>
+<div class="meta"><span class="tag">OSS, merged</span></div>
+<ul>
+<li><a href="https://github.com/modelscope/evalscope/pull/2115">#2115 · Stopped incomplete response streams from counting as successful runs</a></li>
+<li><a href="https://github.com/modelscope/evalscope/pull/2221">#2221 · Kept all request fields when benchmarking the Responses API</a></li>
+<li><a href="https://github.com/modelscope/evalscope/pull/2231">#2231 · Handled scalar JSON values as plain text in line-by-line prompts</a></li>
+</ul>
+</div>
+</div>
+
+<div class="art" id="repo-4">
+<span class="no">04</span>
+<div>
+<h2>Sample Factory</h2>
+<div class="meta"><span class="tag">OSS, merged</span></div>
+<ul>
+<li><a href="https://github.com/alex-petrenko/sample-factory/pull/339">#339 · Kept batch and action dimensions separate for deterministic tuple actions</a></li>
+</ul>
+</div>
+</div>
+
+<div class="art" id="repo-5">
+<span class="no">05</span>
+<div>
+<h2>Braintrust JS SDK</h2>
+<div class="meta"><span class="tag">OSS, merged</span></div>
+<ul>
+<li><a href="https://github.com/braintrustdata/braintrust-sdk-javascript/pull/2767">#2767 · Serialized disk writes to the span cache</a></li>
+</ul>
+</div>
+</div>
+
+<div class="art" id="repo-6">
+<span class="no">06</span>
+<div>
+<h2>MEAL</h2>
+<div class="meta"><span class="tag">OSS, merged</span></div>
+<ul>
+<li><a href="https://github.com/TTomilin/MEAL/pull/15">#15 · Corrected learning curve area calculations and skipped missing transfer windows</a></li>
+</ul>
+</div>
+</div>
+
+<div class="art" id="repo-7">
+<span class="no">07</span>
+<div>
+<h2>Gymnax</h2>
+<div class="meta"><span class="tag">OSS, merged</span></div>
+<ul>
+<li><a href="https://github.com/RobertTLange/gymnax/pull/139">#139 · Seeded the Gymnasium random number generator on reset</a></li>
+<li><a href="https://github.com/RobertTLange/gymnax/pull/133">#133 · Fixed the MNIST loader so bright pixels no longer become negative values</a></li>
+<li><a href="https://github.com/RobertTLange/gymnax/pull/128">#128 · Added independent seeds for parallel environments</a></li>
+<li><a href="https://github.com/RobertTLange/gymnax/pull/129">#129 · Corrected vector dimensions and properties in the Brax adapter</a></li>
+<li><a href="https://github.com/RobertTLange/gymnax/pull/143">#143 · Declared same-step autoreset behavior in the vector wrapper</a></li>
+<li><a href="https://github.com/RobertTLange/gymnax/pull/130">#130 · Broadcast multidimensional bounds when converting Box spaces</a></li>
+<li><a href="https://github.com/RobertTLange/gymnax/pull/138">#138 · Returned NumPy values from Gymnasium wrappers</a></li>
+<li><a href="https://github.com/RobertTLange/gymnax/pull/131">#131 · Kept metadata independent across environments</a></li>
+<li><a href="https://github.com/RobertTLange/gymnax/pull/134">#134 · Corrected the lower bound for MemoryChain observations</a></li>
+<li><a href="https://github.com/RobertTLange/gymnax/pull/136">#136 · Corrected GaussianBandit observation bounds</a></li>
+<li><a href="https://github.com/RobertTLange/gymnax/pull/140">#140 · Matched the Catch observation space to its float32 values</a></li>
+<li><a href="https://github.com/RobertTLange/gymnax/pull/141">#141 · Declared FourRooms coordinates as int32</a></li>
+</ul>
+</div>
+</div>
+
+<div class="art" id="repo-8">
+<span class="no">08</span>
+<div>
+<h2>Metaworld</h2>
+<div class="meta"><span class="tag">OSS, merged</span></div>
+<ul>
+<li><a href="https://github.com/Farama-Foundation/Metaworld/pull/618">#618 · Refreshed the initial observation when resetting the window-close task</a></li>
+</ul>
+</div>
+</div>
+
+<div class="art" id="repo-9">
+<span class="no">09</span>
+<div>
+<h2>Category Encoders</h2>
+<div class="meta"><span class="tag">OSS, merged</span></div>
+<ul>
+<li><a href="https://github.com/scikit-learn-contrib/category_encoders/pull/581">#581 · Preserved integer category labels beyond floating-point precision</a></li>
+<li><a href="https://github.com/scikit-learn-contrib/category_encoders/pull/644">#644 · Preserved fitted column order when passing columns through unchanged</a></li>
+<li><a href="https://github.com/scikit-learn-contrib/category_encoders/pull/576">#576 · Handled missing integer categories in leave-one-out encoding</a></li>
+<li><a href="https://github.com/scikit-learn-contrib/category_encoders/pull/572">#572 · Handled unseen labels of mixed types in leave-one-out encoding</a></li>
+<li><a href="https://github.com/scikit-learn-contrib/category_encoders/pull/577">#577 · Preserved category types in leave-one-out mappings</a></li>
+</ul>
+</div>
+</div>
+
+<div class="art" id="repo-10">
+<span class="no">10</span>
+<div>
+<h2>ShinkaEvolve</h2>
+<div class="meta"><span class="tag">OSS, merged</span></div>
+<ul>
+<li><a href="https://github.com/SakanaAI/ShinkaEvolve/pull/260">#260 · Stopped plots from tracing a best path when no correct program has a score</a></li>
+</ul>
+</div>
+</div>
+
+<div class="art" id="repo-11">
+<span class="no">11</span>
+<div>
+<h2>AOBench</h2>
+<div class="meta"><span class="tag">OSS, merged</span></div>
+<ul>
+<li><a href="https://github.com/MSKazemi/aobench/pull/117">#117 · Tested seeded resets and isolation between episodes</a></li>
+</ul>
+</div>
+</div>
+
+<div class="art" id="repo-12">
+<span class="no">12</span>
+<div>
+<h2>AI-Scientist-v3</h2>
+<div class="meta"><span class="tag">OSS, merged</span></div>
+<ul>
+<li><a href="https://github.com/SakanaAI/AI-Scientist-v3/pull/14">#14 · Updated test setup for the pytest 9.2 registration argument</a></li>
+</ul>
+</div>
+</div>
+
+<div class="art" id="repo-13">
+<span class="no">13</span>
+<div>
+<h2>wshobson / agents</h2>
+<div class="meta"><span class="tag">OSS, merged</span></div>
+<ul>
+<li><a href="https://github.com/wshobson/agents/pull/910">#910 · Corrected the Python SDK patching example in the Temporal guide</a></li>
+</ul>
+</div>
+</div>
+
+<div class="art" id="repo-14">
+<span class="no">14</span>
+<div>
+<h2>Spring Fiesta</h2>
+<div class="meta"><span class="tag">OSS, merged</span></div>
+<ul>
+<li><a href="https://github.com/Spring-Fiesta/frontend-2024/pull/8">#8 · Built the sponsors page and footer</a></li>
+<li><a href="https://github.com/Spring-Fiesta/frontend-2024/pull/11">#11 · Added sponsor images and updated the footer</a></li>
+<li><a href="https://github.com/Spring-Fiesta/frontend-2024/pull/18">#18 · Updated the event logo</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="head" id="projects"><h1>Projects</h1><p class="bio">Agent evaluations, research tools and software I’ve built.</p></div>
+<div class="alist">
+<div class="art" id="agentforge">
+<span class="no">01</span>
+<div>
+<h2>AgentForge</h2>
+<div class="meta"><span class="tag">Agent evaluation</span></div>
+<p>I built a runner with isolated Docker workers and hidden tests. I used it to test four agents over 1,000 rounds on long-horizon tasks.</p><ul><li><a href="https://github.com/Sivadheeraj5356/agentforge">GitHub</a></li></ul>
+</div>
+</div>
+
+<div class="art" id="terminus-logs">
+<span class="no">02</span>
+<div>
+<h2>Terminus Logs</h2>
+<div class="meta"><span class="tag">Benchmark data</span></div>
+<p>I indexed 448 terminal tasks and their revisions, including 19 multi-step environments, to trace each score back to the test that produced it.</p><ul><li><a href="https://github.com/Sivadheeraj5356/terminus-logs">GitHub</a></li></ul>
+</div>
+</div>
+
+<div class="art" id="shellcode">
+<span class="no">03</span>
+<div>
+<h2>Shellcode</h2>
+<div class="meta"><span class="tag">Coding agents</span></div>
+<p>Can an agent fix its own mistakes? In 32 Python trials, one retry with test feedback increased hidden-test passes from 24 to 26.</p><ul><li><a href="https://github.com/Sivadheeraj5356/shellcode">GitHub</a></li></ul>
+</div>
+</div>
+
+<div class="art" id="runable-resume-bench">
+<span class="no">04</span>
+<div>
+<h2>Runable Resume Bench</h2>
+<div class="meta"><span class="tag">Reliability</span></div>
+<p>I deliberately crash long-running workflows to test which steps resume and which side effects repeat.</p><ul><li><a href="https://github.com/Sivadheeraj5356/runable-resume-bench">GitHub</a></li></ul>
+</div>
+</div>
+
+<div class="art" id="phone-use">
+<span class="no">05</span>
+<div>
+<h2>Phone Use</h2>
+<div class="meta"><span class="tag">Android agents</span></div>
+<p>An interface that lets agents read a phone screen, act through ADB and hand control back to a person when needed.</p><ul><li><a href="https://github.com/Sivadheeraj5356/phone-use">GitHub</a></li></ul>
+</div>
+</div>
+
+<div class="art" id="tuneforge">
+<span class="no">06</span>
+<div>
+<h2>TuneForge</h2>
+<div class="meta"><span class="tag">Model training</span></div>
+<p>Tools to estimate GPU memory, fine-tune open models with QLoRA, evaluate results and export to GGUF.</p><ul><li><a href="https://github.com/Sivadheeraj5356/tuneforge">GitHub</a></li></ul>
+</div>
+</div>
+
+<div class="art" id="patchline">
+<span class="no">07</span>
+<div>
+<h2>Patchline</h2>
+<div class="meta"><span class="tag">Developer tools</span></div>
+<p>Compares OpenAPI specifications, finds affected client code and drafts migrations for review.</p><ul><li><a href="https://github.com/Sivadheeraj5356/patchline">GitHub</a></li></ul>
+</div>
+</div>
+
+<div class="art" id="signaldesk-gtm">
+<span class="no">08</span>
+<div>
+<h2>SignalDesk</h2>
+<div class="meta"><span class="tag">Product engineering</span></div>
+<p>A workspace for researching accounts, scoring leads and drafting outreach. A person approves each send.</p><ul><li><a href="https://github.com/Sivadheeraj5356/signaldesk-gtm">GitHub</a></li></ul>
+</div>
+</div>
+
+<div class="art" id="spectrum-sensing-cognitive-iot">
+<span class="no">09</span>
+<div>
+<h2>Cooperative spectrum sensing</h2>
+<div class="meta"><span class="tag">Signal processing</span></div>
+<p>A Python simulation of how connected devices combine energy measurements to detect radio activity.</p><ul><li><a href="https://github.com/Sivadheeraj5356/spectrum-sensing-cognitive-iot">GitHub</a></li></ul>
+</div>
+</div>
+
+<div class="art" id="vela-scheduler-bench">
+<span class="no">10</span>
+<div>
+<h2>Vela Scheduler Bench</h2>
+<div class="meta"><span class="tag">Agent evaluation · Archived</span></div>
+<p>A scheduling environment with verifiable constraints for testing planning agents.</p><ul><li><a href="https://github.com/Sivadheeraj5356/vela-scheduler-bench">GitHub</a></li></ul>
+</div>
+</div>
+
+<div class="art" id="crux-creative-bench">
+<span class="no">11</span>
+<div>
+<h2>Crux Creative Bench</h2>
+<div class="meta"><span class="tag">Model evaluation · Archived</span></div>
+<p>An evaluation suite for models that generate advertising creative.</p><ul><li><a href="https://github.com/Sivadheeraj5356/crux-creative-bench">GitHub</a></li></ul>
+</div>
+</div>
+
+<div class="art" id="answerthis-citation-atlas">
+<span class="no">12</span>
+<div>
+<h2>Citation Atlas</h2>
+<div class="meta"><span class="tag">Research tools · Archived</span></div>
+<p>A map of citation relationships built from OpenAlex records.</p><ul><li><a href="https://github.com/Sivadheeraj5356/answerthis-citation-atlas">GitHub</a></li></ul>
+</div>
+</div>
+
+<div class="art" id="CodeDevIDE">
+<span class="no">13</span>
+<div>
+<h2>CodeDevIDE</h2>
+<div class="meta"><span class="tag">Developer tools</span></div>
+<p>A browser workspace for generating and editing code from a written description.</p><ul><li><a href="https://github.com/Sivadheeraj5356/CodeDevIDE">GitHub</a></li></ul>
+</div>
+</div>
+
+<div class="art" id="work-14">
+<span class="no">14</span>
+<div>
+<h2>StockVaani</h2>
+<div class="meta"><span class="tag">Voice interfaces</span></div>
+<p>Voice order notes for small shops in Indian languages.</p>
+</div>
+</div>
+
+<div class="art" id="work-15">
+<span class="no">15</span>
+<div>
+<h2>PlayGarden</h2>
+<div class="meta"><span class="tag">Multiplayer</span></div>
+<p>A collection of 24 real-time multiplayer browser games.</p><ul><li><a href="https://playgarden-roan.vercel.app/">Live site</a></li></ul>
+</div>
+</div>
+
+<div class="art" id="primer">
+<span class="no">16</span>
+<div>
+<h2>Primer</h2>
+<div class="meta"><span class="tag">Education</span></div>
+<p>An adaptive tutor for early reading, writing and arithmetic.</p><ul><li><a href="https://github.com/Sivadheeraj5356/primer">GitHub</a></li></ul>
+</div>
+</div>
+
+<div class="art" id="mock-ai">
+<span class="no">17</span>
+<div>
+<h2>Mock AI</h2>
+<div class="meta"><span class="tag">Education</span></div>
+<p>Practice interviews with generated questions and feedback.</p><ul><li><a href="https://github.com/Sivadheeraj5356/mock-ai">GitHub</a></li></ul>
+</div>
+</div>
+
+<div class="art" id="orbit-explorer">
+<span class="no">18</span>
+<div>
+<h2>Orbit Explorer</h2>
+<div class="meta"><span class="tag">Visualization</span></div>
+<p>An interactive 3D tour of the solar system.</p><ul><li><a href="https://github.com/Sivadheeraj5356/orbit-explorer">GitHub</a></li></ul>
+</div>
+</div>
+
+<div class="art" id="quizsift">
+<span class="no">19</span>
+<div>
+<h2>QuizSift</h2>
+<div class="meta"><span class="tag">Education</span></div>
+<p>A quiz builder with automatic scoring.</p><ul><li><a href="https://github.com/Sivadheeraj5356/quizsift">GitHub</a></li></ul>
+</div>
+</div>
+
+<div class="art" id="nitya">
+<span class="no">20</span>
+<div>
+<h2>Nitya</h2>
+<div class="meta"><span class="tag">Voice interfaces</span></div>
+<p>A daily Bhagavad Gita reading experience with speech input and playback.</p><ul><li><a href="https://github.com/Sivadheeraj5356/nitya">GitHub</a></li></ul>
+</div>
+</div>
+
+<div class="art" id="3d-portfolio">
+<span class="no">21</span>
+<div>
+<h2>3D portfolio</h2>
+<div class="meta"><span class="tag">Interactive web</span></div>
+<p>An alternative way to explore my work in a three-dimensional space.</p><ul><li><a href="https://github.com/Sivadheeraj5356/3d-portfolio">GitHub</a></li></ul>
+</div>
+</div>
+
+<div class="art" id="more">
+<span class="no">22</span>
+<div>
+<h2>More work</h2>
+<div class="meta"><span class="tag">Archive</span></div>
+<ul><li><a href="https://github.com/Sivadheeraj5356?tab=repositories">Browse all public repositories on GitHub</a></li></ul>
+</div>
+</div>
+</div>
+</div>
+<div class="foot">© 2026 Siva Dheeraj</div>
+</body>
+</html>
